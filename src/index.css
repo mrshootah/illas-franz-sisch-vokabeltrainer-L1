@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: Georgia, serif;
+  --font-sans: "Helvetica Neue", Arial, sans-serif;
+  
+  --color-voyage-cream: #F5F5F0;
+  --color-voyage-ink: #2C2C2C;
+  --color-voyage-olive: #5A5A40;
+  --color-voyage-sand: #D9C5B2;
+  --color-voyage-earth: #8B5E3C;
+  --color-voyage-white: #FFFFFF;
+}
+
+@layer base {
+  body {
+    @apply bg-voyage-cream text-voyage-ink font-sans;
+  }
+}
+
+
